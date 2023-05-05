@@ -4,7 +4,9 @@ Ding je vyhledávač webových stránek, který využívá moderní technologie 
 
 # Budoucnost projektu
 
-V budoucnu je plánováno přidat spoustu nových funkcí a změn. Mezi ně patří například:
+V budoucnu je plánováno začít vyhledávač hostovat, aby na něm mohl vyhledávat jakýkoliv člověk.
+
+Časem je také zamýšleno přidat spoustu nových funkcí a změn. Mezi ně patří:
 
 - [ ] dokončení našeptávání vyhledávání
 - [ ] "nekonečný scroll" s výsledky vyhledávání
