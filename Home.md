@@ -6,10 +6,10 @@ Ding je vyhledávač webových stránek, který využívá moderní technologie 
 
 V budoucnu je plánováno přidat spoustu nových funkcí a změn. Mezi ně patří například:
 
-- dokončení našeptávání vyhledávání
-- "nekonečný scroll" s výsledky vyhledávání
-- about stránka
-- chatbot pro odpovídání na dotazy na základě webových stránek
-- relevantnější výsledky vyhledávání
-- podpora pro více jazyků
-- personalizované výsledky
+- [ ] dokončení našeptávání vyhledávání
+- [ ] "nekonečný scroll" s výsledky vyhledávání
+- [ ] about stránka
+- [ ] chatbot pro odpovídání na dotazy na základě webových stránek
+- [ ] relevantnější výsledky vyhledávání
+- [ ] podpora pro více jazyků
+- [ ] personalizované výsledky
