@@ -11,3 +11,5 @@ V budoucnu je plánováno přidat spoustu nových funkcí a změn. Mezi ně pat�
 - about stránka
 - chatbot pro odpovídání na dotazy na základě webových stránek
 - relevantnější výsledky vyhledávání
+- podpora pro více jazyků
+- personalizované výsledky
