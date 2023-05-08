@@ -17,4 +17,4 @@ Vyhledávač se skládá z několika hlavních souborů a složek:
 5. Zpět je vráceno HTML s výsledky vyhledávání.
 6. Uživateli se výsledky zobrazí.
 
-![Ding search Safari youtube](https://raw.githubusercontent.com/vojhab/ding-search/main/ding-search-safari-youtube.png)
+![Ding search screenshot](https://raw.githubusercontent.com/vojhab/ding-search/main/ding-search-safari-youtube.png)
