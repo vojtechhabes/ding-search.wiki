@@ -11,6 +11,8 @@ Vyhledávač se skládá z několika hlavních souborů a složek:
 
 1. Uživatel zadá hledaný výraz do vyhledávacího pole na hlavní stránce a stiskne tlačítko pro vyhledávání.
 2. Požadavek je odeslán na server.
-3. Server přijme požadavek, prohledá PostgreSQL databázi a vše zpracuje.
-5. Zpět je vráceno vygenerované HTML se všemi výsledky vyhledávání.
-6. Uživatel vše přijme a výsledky se mu zobrazí.
+3. Server přijme požadavek a vytvoří vnoření slov pro hledaný dotaz.
+4. Zkontrolují se překlepy pomocí OpenAI API.
+4. V PostgreSQL databázi se vyhledají nejpodobnější stránky.
+5. Zpět je vráceno HTML s výsledky vyhledávání.
+6. Uživateli se výsledky zobrazí.
