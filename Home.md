@@ -12,6 +12,7 @@ V budoucnu je plánováno začít vyhledávač hostovat, aby na něm mohl vyhled
 - [ ] "nekonečný scroll" s výsledky vyhledávání
 - [ ] about stránka
 - [ ] chatbot pro odpovídání na dotazy na základě webových stránek
-- [ ] relevantnější výsledky vyhledávání
+- [ ] hlasové vyhledávání
+- [x] použít [pgvector](https://github.com/pgvector/pgvector) pro relevantnější výsledky
 - [ ] podpora pro více jazyků
 - [ ] personalizované výsledky
