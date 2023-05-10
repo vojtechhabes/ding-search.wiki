@@ -14,5 +14,5 @@ V budoucnu je plánováno začít vyhledávač hostovat, aby na něm mohl vyhled
 - [ ] chatbot pro odpovídání na dotazy na základě webových stránek
 - [x] hlasové vyhledávání
 - [x] použít [pgvector](https://github.com/pgvector/pgvector) pro relevantnější výsledky
-- [ ] vytvorit složku controllers s veškerou hlavní logikou
+- [ ] vytvořit složku controllers s veškerou hlavní logikou
 - [ ] přidat "rychlé aplikace" do vyhledávání (kalkulačka, překladač, atd.)
