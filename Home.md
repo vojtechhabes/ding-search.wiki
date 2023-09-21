@@ -1,6 +1,6 @@
 # Náplň projektu
 
-Ding je vyhledávač webových stránek, který využívá moderní technologie pro efektivní vyhledávání a procházení shromážděných dat. Vyhledávač je postaven na frameworku Node.js a používá PostgreSQL databázi jako úložiště informací. Pracuje s daty, která sesbíral [web crawler](https://github.com/vojhab/web-crawler).
+Ding je vyhledávač webových stránek, který využívá moderní technologie pro efektivní vyhledávání a procházení shromážděných dat. Vyhledávač je postaven na frameworku Node.js a používá PostgreSQL databázi jako úložiště informací. Pracuje s daty, která sesbíral [web crawler](https://github.com/vojtechhabes/web-crawler).
 
 # Budoucnost projektu
 
